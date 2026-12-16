@@ -1,10 +1,10 @@
 {
-  "aaio": "1.9.1",
-  "freekassa": "1.8.7",
-  "lava": "2.0.0",
-  "enot": "1.8.5",
-  "morune": "1.8.2",
-  "anypay": "1.8.4",
-  "cashfree": "1.8.3",
-  "yookassa": "1.0.1"
+  "Aaio": "2.0.0",
+  "FreeKassa": "2.0.0",
+  "AnyPay": "2.0.0",
+  "Enot": "2.0.0",
+  "Morune": "2.0.0",
+  "Lava": "2.0.1",
+  "Cashfree": "2.0.0",
+  "YooKassa": "2.0.0"
 }
