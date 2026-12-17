@@ -1,10 +1,10 @@
 {
-  "Aaio": "2.0.0",
-  "FreeKassa": "2.0.0",
-  "AnyPay": "2.0.0",
-  "Enot": "2.0.0",
-  "Morune": "2.0.0",
-  "Lava": "2.0.1",
-  "Cashfree": "2.0.0",
-  "YooKassa": "2.0.0"
+  "Aaio": "2.1.0-beta",
+  "FreeKassa": "2.1.0-beta",
+  "AnyPay": "2.1.0-beta",
+  "Enot": "2.1.0-beta",
+  "Morune": "2.1.0-beta",
+  "Lava": "2.1.0-beta",
+  "Cashfree": "2.1.0-beta",
+  "YooKassa": "2.1.0-beta"
 }
